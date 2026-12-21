@@ -1,26 +1,20 @@
 # Python Data Analyzer System
 
-## Overview
+## Project Overview
+A beginner-friendly, menu-driven Python project for entering or loading sample one-dimensional and two-dimensional numeric data and performing basic analysis.
 
-A beginner-friendly, menu-driven Python project for working with manually entered or sample 1D and 2D numeric data. It demonstrates reusable functions and common data-processing techniques.
-
-## Features and Operations
-
-- Enter a one-dimensional list.
-- Enter a two-dimensional list (matrix).
+## Features
+- Enter 1D lists and 2D matrices.
 - Load a built-in sample dataset.
-- Display basic statistics such as length, sum, minimum, and maximum.
-- Calculate averages.
-- Find duplicate and unique values.
-- Demonstrate flexible function arguments with `*args` and `**kwargs`.
-- Practise recursion, lambda functions, sorting, and list operations.
+- Calculate length, sum, average, minimum, and maximum.
+- Identify duplicate and unique values.
+- Practise flexible arguments with `*args` and `**kwargs`.
+- Demonstrate recursion, lambda functions, sorting, and list operations.
 
-## Python Concepts
-
-Functions, global variables, built-in functions, user-defined functions, lambda expressions, recursion, list comprehension, sorting, 2D lists, and multiple return values.
+## Skills Demonstrated
+Python functions, global variables, built-in functions, lambda expressions, recursion, list comprehension, sorting, 2D lists, and multiple return values.
 
 ## Project Structure
-
 ```text
 project-4---python-data-analyser/
 ├── proj4.py
@@ -28,21 +22,16 @@ project-4---python-data-analyser/
 ```
 
 ## Requirements
-
 Python 3. No external packages are required for the described core operations.
 
-## How to Run
-
+## Run the Project
 ```bash
 python proj4.py
 ```
+Follow the console menu to enter data or select an operation.
 
-Follow the prompts in the console to enter data or select the available operations.
-
-## Learning Purpose
-
-This project is a practical exercise in Python fundamentals and basic data handling. It is not a production analytics application.
+## Learning Outcome
+Built confidence with reusable functions and fundamental data-processing logic. This is a learning project rather than a production analytics application.
 
 ## Author
-
 Parth Patel
