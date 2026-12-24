@@ -16,7 +16,7 @@ Python functions, global variables, built-in functions, lambda expressions, recu
 
 ## Project Structure
 ```text
-project-4---python-data-analyser/
+Python-Data-Analyzer/
 ├── proj4.py
 └── README.md
 ```
